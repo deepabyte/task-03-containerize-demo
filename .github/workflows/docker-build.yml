@@ -1,0 +1,25 @@
+
+name: Docker Build and Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  docker:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Docker image
+        run: docker build -t containerize-demo ./Task-03-Containerize-Demo
+
+      - name: Run container
+        run: docker run --rm containerize-demo
+
+      - name: Verify non-root user
+        run: docker run --rm --entrypoint id containerize-demo
