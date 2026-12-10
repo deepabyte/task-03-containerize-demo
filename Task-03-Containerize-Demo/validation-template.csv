@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 valid and 0 invalid,24 valid and 0 invalid,PASS,evidence/T01.png
+T02,Empty input,0 valid and 0 invalid,0 valid and 0 invalid,PASS,evidence/T02.png
+T03,Invalid status,0 valid and 1 invalid,0 valid and 1 invalid,PASS,evidence/T03.png
